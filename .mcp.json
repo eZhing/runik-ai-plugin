@@ -1,0 +1,6 @@
+{
+  "runik-ai": {
+    "type": "http",
+    "url": "https://runikapp.com/mcp"
+  }
+}

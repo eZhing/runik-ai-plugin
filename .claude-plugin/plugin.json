@@ -1,0 +1,13 @@
+{
+  "name": "runik-ai",
+  "description": "Business management by conversation. Describe your business and get a complete CRM, ERP, dashboards, kanban, and reports in 2 minutes. 26 industry templates. Free.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Allware SpA",
+    "url": "https://runikapp.com"
+  },
+  "homepage": "https://runikapp.com",
+  "repository": "https://github.com/eZhing/runik-ai-plugin",
+  "license": "BSL-1.1",
+  "keywords": ["business", "crm", "erp", "management", "mcp", "dashboard", "kanban", "reports"]
+}
